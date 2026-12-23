@@ -6,18 +6,18 @@ I'm a biomedical engineering graduate student at the University of South Florida
 
 I'm interested in applying these skills to electronic systems across industries, including medical device development.
 
-[**Engineering Portfolio**](https://www.joseph-groom.com/) · [**Resume**](https://www.joseph-groom.com/resume.html) · [**LinkedIn**](https://www.linkedin.com/in/josephagroom/)
+[**Engineering Portfolio**](https://josephagroom.com/) · [**Resume**](https://josephagroom.com/resume.html) · [**LinkedIn**](https://www.linkedin.com/in/josephagroom/)
 
 ## Featured Engineering Projects
 
 | Project | Engineering highlights |
 | --- | --- |
-| **[PERIFUSE — Wearable Immune Cell Delivery](https://www.joseph-groom.com/projects/perifuse.html)** | Designed a 17 × 12 mm ATtiny1616 controller PCB and low-power embedded C firmware for scheduled micropump actuation in a collaborative prototype developed with Moffitt Cancer Center. |
-| **[Ophthalmic Instrumentation](https://www.joseph-groom.com/projects/ophthalmology-instrumentation.html)** · [Source code](https://github.com/Oupobopoc-C6H6/ophthalmic-instrumentation) | Developed microcontroller-based pressure and flow sensor acquisition and a portable, laptop-based Python application for live visualization and CSV recording during vivarium research. |
-| **[SunScream — UV Monitoring & Analysis](https://www.joseph-groom.com/projects/sunscream.html)** · [Source code](https://github.com/Oupobopoc-C6H6/SunScream) | Developed two UV-sensing prototypes: an ESP32 Bluetooth exposure monitor and an ATmega328P-based sunscreen comparison system with a Python interface. |
-| **[FPGA Digital Design & SPI Display](https://www.joseph-groom.com/projects/fpga-digital-design.html)** | Developed and tested a VHDL-based SPI display controller on an Artix-7 FPGA to initialize and render graphics on an ST7789 TFT display. |
+| **[PERIFUSE — Wearable Immune Cell Delivery](https://josephagroom.com/projects/perifuse.html)** | Designed a 17 × 12 mm ATtiny1616 controller PCB and low-power embedded C firmware for scheduled micropump actuation in a collaborative prototype developed with Moffitt Cancer Center. |
+| **[Ophthalmic Instrumentation](https://josephagroom.com/projects/ophthalmology-instrumentation.html)** · [Source code](https://github.com/Oupobopoc-C6H6/ophthalmic-instrumentation) | Developed microcontroller-based pressure and flow sensor acquisition and a portable, laptop-based Python application for live visualization and CSV recording during vivarium research. |
+| **[SunScream — UV Monitoring & Analysis](https://josephagroom.com/projects/sunscream.html)** · [Source code](https://github.com/Oupobopoc-C6H6/SunScream) | Developed two UV-sensing prototypes: an ESP32 Bluetooth exposure monitor and an ATmega328P-based sunscreen comparison system with a Python interface. |
+| **[FPGA Digital Design & SPI Display](https://josephagroom.com/projects/fpga-digital-design.html)** | Developed and tested a VHDL-based SPI display controller on an Artix-7 FPGA to initialize and render graphics on an ST7789 TFT display. |
 
-[Explore all engineering projects](https://www.joseph-groom.com/projects.html), including analog circuit design and biomedical signal processing.
+[Explore all engineering projects](https://josephagroom.com/projects.html), including analog circuit design and biomedical signal processing.
 
 ## Technical Skills
 
